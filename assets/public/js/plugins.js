@@ -29,5 +29,6 @@ var $plugins =
 {"name":"ThroughFailedToLoad","status":true,"description":"ロード失敗エラーのすり抜けプラグイン","parameters":{"テストプレー時無効":"true","Web版で無効":"false","無視種別":"3"}},
 {"name":"Wataridori_CharacterVoice","status":true,"description":"「キャラクターボイス実装プラグイン」","parameters":{"CommandText_WindowOptions":"CV 音量","CV_StoreFolderName":"cv","UseToVolume":"true","BgmVolume_DuringPlayCV":"50","BgsVolume_DuringPlayCV":"50","MeVolume_DuringPlayCV":"50","SeVolume_DuringPlayCV":"50"}},
 {"name":"Wataridori_AddFileSystem","status":false,"description":"「修正パッチ追加プラグイン」","parameters":{"name_folder":"patch","partition_string":"-","name_log_text":"log","name_command":"APPLY PATCH","make_log_text":"true","make_title_command":"true","shutdown":"true"}},
-{"name":"Valkrie","status":true,"description":"Valkrie box menu for safe resource adjustments.","parameters":{}}
+{"name":"LustGlassPanel","status":true,"description":"Reusable Liquid Glass panel UI.","parameters":{}},
+{"name":"Valkrie","status":true,"description":"LUST MOD adapter for verified game resource variables.","parameters":{}}
 ];
